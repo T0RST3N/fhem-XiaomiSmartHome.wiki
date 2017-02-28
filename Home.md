@@ -17,6 +17,7 @@ https://louiszl.gitbooks.io/lumi-gateway-local-api/content/device_discover.html
 
 # devStateIcon
 motion: 	
-motion:motion_detector@red off:motion_detector@green
+motion:motion_detector@red off:motion_detector@green`
+
 magnet:
-open:fts_door_open@red close:fts_door@green
+`open:fts_door_open@red close:fts_door@green`
