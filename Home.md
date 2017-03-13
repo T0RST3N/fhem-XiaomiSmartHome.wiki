@@ -2,6 +2,7 @@
 Folgende Perl Module müssen installiert sein:
 * JSON
 * MULTICAST
+* CBC (for AES encryption)
 
 `apt-get install libio-socket-multicast-perl`
 
