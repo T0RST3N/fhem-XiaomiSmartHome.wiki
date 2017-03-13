@@ -7,6 +7,8 @@ Folgende Perl Module müssen installiert sein:
 
 `apt-get install libjson-perl`
 
+`apt-get install libcrypt-cbc-perl`
+
 # DEFINE
 `define <DEINNAMEWIEDUWILLST> XiaomiSmartHome <IP_DES_MI_GATEWAYS>`
 
