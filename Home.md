@@ -28,5 +28,5 @@ magnet: `open:fts_door_open@red close:fts_door@green`
 
 
 # Password for WRITE (Change GW LED Color, ...)
-*Start Xioami APP
+* Start Xioami APP
 
