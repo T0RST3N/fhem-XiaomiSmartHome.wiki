@@ -32,8 +32,14 @@ magnet: `open:fts_door_open@red close:fts_door@green`
 ![](https://github.com/T0RST3N/fhem-XiaomiSmartHome/blob/master/images/1.png)
 ![About](https://github.com/T0RST3N/fhem-XiaomiSmartHome/blob/master/images/2.png)
 Click About
+
 ![gateway information](https://github.com/T0RST3N/fhem-XiaomiSmartHome/blob/master/images/3.png)
 Click Gateyway information
+
 ![Pushbutton](https://github.com/T0RST3N/fhem-XiaomiSmartHome/blob/master/images/4.png)
 Click on the left Pushbutton
+
 ![Password](https://github.com/T0RST3N/fhem-XiaomiSmartHome/blob/master/images/5.png)
+
+Set the password on the GatewayDevice in FHEM
+![FHEM Set password](https://github.com/T0RST3N/fhem-XiaomiSmartHome/blob/master/images/6.png)
