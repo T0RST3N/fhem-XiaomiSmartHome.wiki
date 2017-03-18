@@ -42,4 +42,4 @@ Click on the left Pushbutton
 ![Password](https://github.com/T0RST3N/fhem-XiaomiSmartHome/blob/master/images/5.png)
 
 Set the password on the GatewayDevice in FHEM
-![FHEM Set password](https://github.com/T0RST3N/fhem-XiaomiSmartHome/blob/master/images/6.png)
+![FHEM Set password](https://github.com/T0RST3N/fhem-XiaomiSmartHome/blob/master/images/6.PNG)
