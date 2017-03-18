@@ -25,3 +25,8 @@ https://louiszl.gitbooks.io/lumi-gateway-local-api/content/device_discover.html
 motion: `motion:motion_detector@red off:motion_detector@green`
 
 magnet: `open:fts_door_open@red close:fts_door@green`
+
+
+# Password for WRITE (Change GW LED Color, ...)
+*Start Xioami APP
+
