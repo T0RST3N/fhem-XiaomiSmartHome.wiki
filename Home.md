@@ -1,5 +1,6 @@
-# Benötigte PERL Module
-Folgende Perl Module müssen installiert sein:
+# Required PERL Module
+
+The following Perl modules must be installed:
 * JSON
 * MULTICAST
 * CBC (for AES encryption)
@@ -16,9 +17,10 @@ Folgende Perl Module müssen installiert sein:
 # DEFINE
 `define <DEINNAMEWIEDUWILLST> XiaomiSmartHome <IP_DES_MI_GATEWAYS>`
 
-# Developermode des Gateways einschalten!
-Ohne den Developermode ist keine Kommunikation mit dem XiaomiSmartHome Gateway möglich.
-Hier ist beschrieben wie man den Developermode einschaltet.
+# Developermode on the gateway!
+Without the developer mode, no communication with the XiaomiSmartHome gateway is possible.
+Here is how to turn on the developer code. You need an android device.
+You must often click on the APP versionsnumber to activate the hidden menu.
 https://louiszl.gitbooks.io/lumi-gateway-local-api/content/device_discover.html
 
 # devStateIcon
