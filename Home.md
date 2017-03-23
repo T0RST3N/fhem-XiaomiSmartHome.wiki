@@ -19,9 +19,9 @@ The following Perl modules must be installed:
 
 # Developermode on the gateway!
 Without the developer mode, no communication with the XiaomiSmartHome gateway is possible.
-Here is how to turn on the developer code. You need an android device.
-You must often click on the APP versionsnumber to activate the hidden menu.
-https://louiszl.gitbooks.io/lumi-gateway-local-api/content/device_discover.html
+You need an android device. You must often click on the APP versionsnumber to activate the hidden menu.
+Here is how to turn on the developer mode. https://louiszl.gitbooks.io/lumi-gateway-local-api/content/device_discover.html
+The password shown in the app must set on the FHEM XioamiSmartHome Gatewaydevice! (see additional pictures below)
 
 # devStateIcon
 motion: `motion:motion_detector@red off:motion_detector@green`
