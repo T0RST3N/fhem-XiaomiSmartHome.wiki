@@ -30,7 +30,7 @@ magnet: `open:fts_door_open@red close:fts_door@green`
 You can set a motion Off Timer Attribut on the motion sensor device. You can set 1, 5 or 10 seconds after
 the motion sensors will automatically set to off.
 Background: The motionsensors does not send off immediately.
-The Motionsensor send a no_motion after 60, 120, 180, 300, 600, 1800 seconds no motion is detected. 
+The Motionsensor send a no_motion after 120, 180, 300, 600, 1200 seconds no motion is detected. 
 
 
 # Password for WRITE (Change GW LED Color, ...)
