@@ -14,14 +14,17 @@ The following Perl modules must be installed:
 
 `root@fhemdev:~# cpan Crypt::Cipher::AES`
 
-# DEFINE
-`define <DEINNAMEWIEDUWILLST> XiaomiSmartHome <IP_DES_MI_GATEWAYS>`
-
 # Developermode on the gateway!
 Without the developer mode, no communication with the XiaomiSmartHome gateway is possible.
 You need an android device. You must often click on the APP versionsnumber to activate the hidden menu.
 Here is how to turn on the developer mode. https://louiszl.gitbooks.io/lumi-gateway-local-api/content/device_discover.html
 The password shown in the app must set on the FHEM XioamiSmartHome Gatewaydevice! (see additional pictures below)
+
+# DEFINE
+`define <DEINNAMEWIEDUWILLST> XiaomiSmartHome <IP_DES_MI_GATEWAYS>`
+
+# Update FHEM Modules
+* update all https://raw.githubusercontent.com/T0RST3N/fhem-XiaomiSmartHome/master/controls_mish.txt
 
 # devStateIcon
 motion: `motion:motion_detector@red off:motion_detector@green`
