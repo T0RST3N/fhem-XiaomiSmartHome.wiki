@@ -16,8 +16,8 @@ The following Perl modules must be installed:
 
 # Developermode on the gateway!
 Without the developer mode, no communication with the XiaomiSmartHome gateway is possible.
-You need an android device. You must often click on the APP versionsnumber to activate the hidden menu.
-Here is how to turn on the developer mode.<br/>https://louiszl.gitbooks.io/lumi-gateway-local-api/content/device_discover.html<br/>
+You need an android or ios device. You must often click on the APP versionsnumber to activate the hidden menu.
+Here is how to turn on the developer mode.<br/>Android -> https://louiszl.gitbooks.io/lumi-gateway-local-api/content/device_discover.html<br/>
 IOS go here -> https://github.com/fooxy/homeassistant-aqara/wiki/Enable-dev-mode<br/>
 The password shown in the app must set on the FHEM XioamiSmartHome Gatewaydevice! (see additional pictures below)
 
