@@ -39,8 +39,8 @@ Background: The motionsensors does not send off immediately.
 The Motionsensor send a no_motion after 120, 180, 300, 600, 1200 seconds no motion is detected. 
 
 # Setting attribut timestamp-on-change-reading and event-on-change-reading
-Every sensor will send every hour a heartbeat signal. To prevent that the reading **state** will also
-set you can set the attributs
+Every sensor will send every hour a heartbeat signal. The reading **state** will also
+set to prevent that set the attributs:
 
     timestamp-on-change-reading   state
     event-on-change-reading   .*
