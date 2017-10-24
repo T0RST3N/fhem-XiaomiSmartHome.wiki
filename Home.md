@@ -5,12 +5,15 @@ The following Perl modules must be installed:
 * MULTICAST
 * CBC (for AES encryption)
 * Crypt::Cipher::AES (for AES encryption)
+* Math::Round
 
 `root@fhemdev:~# apt-get install libio-socket-multicast-perl`
 
 `root@fhemdev:~# apt-get install libjson-perl`
 
 `root@fhemdev:~# apt-get install libcrypt-cbc-perl`
+
+`root@fhemdev:~# apt-get install libmath-round-perl`
 
 `root@fhemdev:~# cpan Crypt::Cipher::AES`
 
