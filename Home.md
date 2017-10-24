@@ -13,9 +13,9 @@ The following Perl modules must be installed:
 
 `root@fhemdev:~# apt-get install libcrypt-cbc-perl`
 
-`root@fhemdev:~# apt-get install libmath-round-perl`
-
 `root@fhemdev:~# cpan Crypt::Cipher::AES`
+
+`root@fhemdev:~# apt-get install libmath-round-perl`
 
 # Set Developermode on the gateway!
 Without the developer mode, no communication with the XiaomiSmartHome gateway is possible.
