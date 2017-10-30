@@ -38,6 +38,8 @@ motion: `motion:motion_detector@red off:motion_detector@green`
 
 magnet: `open:fts_door_open@red close:fts_door@green`
 
+leak: `leak:humidity@red no_leak:humidity@green`
+
 # motionOffTimer
 You can set a motion Off Timer Attribut on the motion sensor device. You can set 1, 5 or 10 seconds after
 the motion sensors will automatically set to off.
