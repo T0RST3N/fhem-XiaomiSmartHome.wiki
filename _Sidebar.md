@@ -1,3 +1,7 @@
 [PERL](#RequiredPERLModule)  
+[Ports](#Ports)
+[Define](#Define)
+[FHEM](#Fhem)
+[devStateIcon](#devStateIcon)
 [Developermode](#SetDevelopermodeonthegateway)
 [Using DOCKER](#UsingFHEMinaDOCKERContainer)
