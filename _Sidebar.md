@@ -1,3 +1,3 @@
-[Required PERL Module](#Required PERL Module)  
-[Set Developermode on the gateway!](#Set Developermode on the gateway!)
-[Using FHEM in a DOCKER Container.](#Using FHEM in a DOCKER Container.)
+[Required PERL Module](#RequiredPERLModule)  
+[Set Developermode on the gateway!](#SetDevelopermodeonthegateway)
+[Using FHEM in a DOCKER Container.](#UsingFHEMinaDOCKERContainer)
